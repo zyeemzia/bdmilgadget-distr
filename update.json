@@ -1,7 +1,7 @@
 {
-  "versionCode": 4,
-  "versionName": "1.0.3",
-  "apkUrl": "https://github.com/zyeemzia/bdmilgadget-distr/releases/download/v1.0.3/bdmilgadget.apk",
-  "changeLog": "BD MIL GADGET 1.0.3\n\n• Landscape: content sits beside the map, every field visible\n• Share saved routes to another phone and FOLLOW them there\n• In-app updates: a notification when a new version is out, then download and install inside the app; the download is checked before it installs\n• App icon follows the light / dark theme\n• Portrait and landscape layouts checked on every screen\n• Tactical Suite: new BD MIL WX icon\n• Faster, smoother, bug fixes",
-  "sha256": "1e364a488c8892d0b7ae9fec901d47b7697a8155a43667db8565a9b1faa206fe"
+  "versionCode": 5,
+  "versionName": "1.0.4",
+  "apkUrl": "https://github.com/zyeemzia/bdmilgadget-distr/releases/download/v1.0.4/bdmilgadget.apk",
+  "changeLog": "BD MIL GADGET 1.0.4\n\n• Landscape: content sits beside the map, every field visible\n• Share saved routes to another phone and FOLLOW them there\n• In-app updates: a notification when a new version is out, then download and install inside the app; the download is checked before it installs\n• App icon follows the light / dark theme\n• Portrait and landscape layouts checked on every screen\n• Tactical Suite: new BD MIL WX icon\n• Faster, smoother, bug fixes",
+  "sha256": "df1633d063476a5192cd62c70421bfcdaf4015853b4916b3948cf13ba36edcb4"
 }
