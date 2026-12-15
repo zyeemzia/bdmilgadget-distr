@@ -1,6 +1,7 @@
 {
-  "versionCode": 3,
-  "versionName": "1.0.2",
-  "apkUrl": "https://github.com/zyeemzia/bdmilgadget-distr/releases/download/v1.0.2/bdmilgadget.apk",
-  "changeLog": "BD MIL GADGET 1.0.2 - SEA, SKY & SHARE UPDATE\n\n⚓ NEW: NAVY & AIR TAB\n• NAVY: passage leg on the map, course to steer through a current, CPA collision check, horizon & light range, sextant distance off, tide (rule of twelfths), Beaufort, endurance with radius-of-action ring\n• AIR: nav leg with wind triangle, runway/LZ crosswind, pressure & density altitude, true airspeed, fuel & time, descent planning, equal-time point & point of no return\n\n🧭 FOLLOW\n• Shows TO ROUTE START while heading to the first point\n• Clear in night vision: status by brightness, off-route brightest\n• TRACKER + FOLLOW now share the GPS cleanly; notification shows what is really running\n\n🎯 ARTY & MAPS\n• Type 6/8/10-figure GR (with map sheet) or lat/lon on every tool map\n• TRUE / MAG / GRID north for artillery\n\n🔁 ROUTES: SHARE, BACKUP & RESTORE\n• Share one, several or all routes (with waypoints) - the other phone opens the file straight in the app and imports it, duplicates skipped, ready to FOLLOW\n• Full backup to Drive / WhatsApp / Bluetooth and one-tap restore\n• GPX import and export for other map apps\n\n🔔 Update alerts now appear on the next launch after a release\n⚡ Faster, smoother, more robust\n\n📖 Field manual updated for every tab\n\nCopyright © ZyeemZia"
+  "versionCode": 4,
+  "versionName": "1.0.3",
+  "apkUrl": "https://github.com/zyeemzia/bdmilgadget-distr/releases/download/v1.0.3/bdmilgadget.apk",
+  "changeLog": "BD MIL GADGET 1.0.3\n\n• Landscape: content sits beside the map, every field visible\n• Share saved routes to another phone and FOLLOW them there\n• In-app updates: a notification when a new version is out, then download and install inside the app; the download is checked before it installs\n• App icon follows the light / dark theme\n• Portrait and landscape layouts checked on every screen\n• Tactical Suite: new BD MIL WX icon\n• Faster, smoother, bug fixes",
+  "sha256": "1e364a488c8892d0b7ae9fec901d47b7697a8155a43667db8565a9b1faa206fe"
 }
